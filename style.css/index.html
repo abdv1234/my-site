@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню ресторана</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🍽 Меню нашего кафе "MAGNAT"</h1>
+        <nav class="menu">
+            <ul>
+                <li><a href="#" onclick="showSection('menuSection')">Меню</a></li>
+                <li><a href="#" onclick="showSection('aboutSection')">О нас</a></li>
+                <li><a href="#" onclick="showSection('contactSection')">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="menuSection" class="menu-section">
+            <div class="dish">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Pizza_Margherita_stu_spivack.jpg" alt="Пицца Маргарита">
+                <h2>Пицца Маргарита</h2>
+                <p>Классическая пицца с томатами, сыром моцарелла и базиликом.</p>
+                <span class="price">450 С</span>
+            </div>
+
+            <div class="dish">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Hamburger_-_Evan_Swigart.jpg" alt="Бургер Классический">
+                <h2>Бургер Классический</h2>
+                <p>Сочная говядина, сыр, салат и соус на пышной булочке.</p>
+                <span class="price">390 С</span>
+            </div>
+
+            <div class="dish">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Sushi_platter.jpg" alt="Суши Ассорти">
+                <h2>Суши Ассорти</h2>
+                <p>Набор из свежих роллов и нигири с лососем и тунцом.</p>
+                <span class="price">690 С</span>
+            </div>
+
+            <div class="dish">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Spaghetti_alle_vongole_%28Spaghetti_with_clams%29.jpg" alt="Паста с морепродуктами">
+                <h2>Паста с морепродуктами</h2>
+                <p>Спагетти с мидиями, кальмарами и ароматным соусом.</p>
+                <span class="price">520 С</span>
+            </div>
+        </section>
+
+        <section id="aboutSection" class="hidden">
+            <h2>О нас</h2>
+            <p>Мы — замечательная команда, которая готовит с любовью и вниманием к деталям! ❤️  
+            Наше кафе — это место, где каждый гость чувствует себя как дома.</p>
+        </section>
+
+        <section id="contactSection" class="hidden">
+            <h2>Контакты</h2>
+            <p>📞 Телефон: +996990000012</p>
+            <p>📍 Адрес: ул. Араванская, 12, г. Ош</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© BY TOHIROV ABDUVOHID</p>
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            document.querySelectorAll('main section').forEach(sec => sec.classList.add('hidden'));
+            document.getElementById(sectionId).classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
